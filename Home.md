@@ -1,0 +1,1 @@
+Documentation for my processes and discoveries while datamining various games.
