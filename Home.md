@@ -1,1 +1,1 @@
-Documentation for my processes and discoveries while datamining various games.
+Documentation for my processes and discoveries while datamining various games. Progress will be slow as many of the games I've datamined I do not currently have installed to go back and double-check.
